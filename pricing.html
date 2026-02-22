@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing — Creation Hub</title>
+    <meta name="description"
+        content="Transparent studio access rates, post-production services, and membership plans for serious creators. Book your session at Creation Hub today." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="pricing.css" />
+</head>
+
+<body>
+
+    <!-- ─────────────── NAV ─────────────── -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__logo">Creation<span>Hub</span></a>
+            <ul class="nav__links">
+                <li><a href="index.html#problem">About</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="register.html" class="nav__cta-link">Join Now</a></li>
+            </ul>
+            <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav__mobile" id="mobileMenu">
+            <a href="index.html#problem">About</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="community.html">Community</a>
+            <a href="register.html">Join Now</a>
+        </div>
+    </nav>
+
+    <!-- ─────────────── HERO ─────────────── -->
+    <section class="pricing-hero" id="hero">
+        <div class="pricing-hero__glow pricing-hero__glow--a"></div>
+        <div class="pricing-hero__glow pricing-hero__glow--b"></div>
+        <div class="pricing-hero__content">
+            <div class="pricing-hero__badge">Built for Serious Creators</div>
+            <h1 class="pricing-hero__headline">Transparent Pricing.<br />Professional Results.</h1>
+            <p class="pricing-hero__sub">Flexible access to studio infrastructure, editing services, and creator growth
+                support.</p>
+            <div class="pricing-hero__actions">
+                <a href="#studio-access" class="btn btn--primary btn--large" id="hero-book-btn">Book a Session</a>
+                <a href="#memberships" class="btn btn--ghost btn--large" id="hero-membership-btn">Explore
+                    Memberships</a>
+            </div>
+        </div>
+        <div class="pricing-hero__scroll-hint">
+            <span>Scroll</span>
+            <div class="pricing-hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ─────────────── STUDIO ACCESS ─────────────── -->
+    <section class="studio-access section" id="studio-access">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Hourly Access</p>
+                <h2 class="section-title">Studio Access Rates</h2>
+                <p class="section-sub">Professional-grade environments. No compromise on quality.</p>
+            </div>
+            <div class="studio-access__grid">
+
+                <!-- Creator Access -->
+                <div class="rate-card reveal reveal-delay-1" id="rate-creator">
+                    <div class="rate-card__top">
+                        <div class="rate-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <polygon points="23 7 16 12 23 17 23 7" />
+                                <rect x="1" y="5" width="15" height="14" rx="2" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="rate-card__name">Creator Access</p>
+                            <div class="rate-card__price">
+                                <span class="rate-card__currency">₹</span>
+                                <span class="rate-card__amount">499</span>
+                                <span class="rate-card__unit">/hour</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="rate-card__desc">Self-operated session in a professional shooting environment. Ideal for
+                        confident creators.</p>
+                    <ul class="rate-card__features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Professional shooting environment</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Essential camera setup</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Lighting &amp; microphone setup</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Standard backdrop</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Self-operated session</li>
+                    </ul>
+                    <a href="#final-cta" class="btn btn--outline" id="book-creator-btn">Book Creator Access</a>
+                </div>
+
+                <!-- Pro Studio (Featured) -->
+                <div class="rate-card rate-card--featured reveal reveal-delay-2" id="rate-pro">
+                    <div class="rate-card__badge">Most Popular</div>
+                    <div class="rate-card__top">
+                        <div class="rate-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M15 10l4.553-2.069A1 1 0 0121 8.82V15.18a1 1 0 01-1.447.89L15 14" />
+                                <rect x="1" y="6" width="14" height="12" rx="2" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="rate-card__name">Pro Studio Session</p>
+                            <div class="rate-card__price">
+                                <span class="rate-card__currency">₹</span>
+                                <span class="rate-card__amount">899</span>
+                                <span class="rate-card__unit">/hour</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="rate-card__desc">Assisted session with technical support and creative direction. Our
+                        most-booked option.</p>
+                    <ul class="rate-card__features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Advanced camera configuration</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Optimized lighting setup</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Technical assistance during shoot</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Creative direction support</li>
+                    </ul>
+                    <a href="#final-cta" class="btn btn--primary" id="book-pro-btn">Book Pro Session</a>
+                </div>
+
+                <!-- Podcast Suite -->
+                <div class="rate-card reveal reveal-delay-3" id="rate-podcast">
+                    <div class="rate-card__top">
+                        <div class="rate-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z" />
+                                <path d="M19 10v2a7 7 0 01-14 0v-2" />
+                                <line x1="12" y1="19" x2="12" y2="23" />
+                                <line x1="8" y1="23" x2="16" y2="23" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="rate-card__name">Signature Podcast Suite</p>
+                            <div class="rate-card__price">
+                                <span class="rate-card__currency">₹</span>
+                                <span class="rate-card__amount">1,099</span>
+                                <span class="rate-card__unit">/hour</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="rate-card__desc">Dedicated podcasting environment with multi-mic setup and interview-ready
+                        staging.</p>
+                    <ul class="rate-card__features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Multi-mic audio setup</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Interview-ready environment</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Sound-controlled recording space</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Camera setup for podcast format</li>
+                    </ul>
+                    <a href="#final-cta" class="btn btn--outline" id="book-podcast-btn">Book Podcast Suite</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────────────── POST-PRODUCTION ─────────────── -->
+    <section class="post-production section" id="post-production">
+        <div class="container">
+            <div class="post-production__inner">
+                <div class="post-production__left reveal">
+                    <p class="section-tag">Post-Production</p>
+                    <h2 class="section-title post-production__title">Enhance Your<br />Content</h2>
+                    <p class="post-production__desc">Professional editing and creative production services designed to
+                        make your content perform — not just look good.</p>
+                    <a href="#final-cta" class="btn btn--outline" id="add-editing-btn">Add Editing to Your Session</a>
+                </div>
+                <div class="post-production__right">
+                    <div class="service-item reveal reveal-delay-1" id="service-shortform">
+                        <div class="service-item__left">
+                            <div class="service-item__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Short-Form Editing</h3>
+                                <p>High-engagement edits optimized for reels, shorts, and vertical content.</p>
+                            </div>
+                        </div>
+                        <div class="service-item__price">from <strong>₹699</strong></div>
+                    </div>
+
+                    <div class="service-item reveal reveal-delay-2" id="service-longform">
+                        <div class="service-item__left">
+                            <div class="service-item__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polygon points="23 7 16 12 23 17 23 7" />
+                                    <rect x="1" y="5" width="15" height="14" rx="2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Long-Form YouTube Production</h3>
+                                <p>Structured storytelling edit with chapter flow, retention optimization, and B-roll
+                                    integration.</p>
+                            </div>
+                        </div>
+                        <div class="service-item__price">from <strong>₹2,499</strong></div>
+                    </div>
+
+                    <div class="service-item reveal reveal-delay-3" id="service-thumbnails">
+                        <div class="service-item__left">
+                            <div class="service-item__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                                    <circle cx="8.5" cy="8.5" r="1.5" />
+                                    <polyline points="21 15 16 10 5 21" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Thumbnail &amp; Visual Assets</h3>
+                                <p>Click-worthy thumbnails and branded visual assets for consistent channel identity.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="service-item__price">from <strong>₹299</strong></div>
+                    </div>
+
+                    <div class="service-item reveal reveal-delay-4" id="service-strategy">
+                        <div class="service-item__left">
+                            <div class="service-item__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Content Strategy Session</h3>
+                                <p>One-on-one session to map your content pillars, posting cadence, and growth levers.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="service-item__price"><strong>₹499</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────────────── MEMBERSHIPS ─────────────── -->
+    <section class="memberships section" id="memberships">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Recurring Access</p>
+                <h2 class="section-title">Membership Plans</h2>
+                <p class="section-sub">Consistent access. Better rates. Priority everything.</p>
+            </div>
+            <div class="memberships__grid">
+
+                <div class="membership-card reveal reveal-delay-1" id="membership-creator">
+                    <div class="membership-card__header">
+                        <p class="membership-card__tier">Creator</p>
+                        <div class="membership-card__price">
+                            <span class="membership-card__currency">₹</span>
+                            <span class="membership-card__amount">1,999</span>
+                            <span class="membership-card__period">/month</span>
+                        </div>
+                        <p class="membership-card__tagline">Everything you need to create consistently.</p>
+                    </div>
+                    <ul class="membership-card__features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Priority booking access</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>4 studio hours included per month</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Community &amp; events access</li>
+                    </ul>
+                    <a href="#final-cta" class="btn btn--outline membership-card__cta" id="join-creator-btn">Join
+                        Creator Membership</a>
+                </div>
+
+                <div class="membership-card membership-card--featured reveal reveal-delay-2" id="membership-pro">
+                    <div class="membership-card__recommended">Recommended</div>
+                    <div class="membership-card__header">
+                        <p class="membership-card__tier">Pro Creator</p>
+                        <div class="membership-card__price">
+                            <span class="membership-card__currency">₹</span>
+                            <span class="membership-card__amount">4,999</span>
+                            <span class="membership-card__period">/month</span>
+                        </div>
+                        <p class="membership-card__tagline">For creators scaling output and brand deals.</p>
+                    </div>
+                    <ul class="membership-card__features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Extended studio access — 10 hrs/month</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Editing credits included</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Brand collaboration eligibility</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Priority support</li>
+                    </ul>
+                    <a href="#final-cta" class="btn btn--primary membership-card__cta" id="join-pro-btn">Join Pro
+                        Membership</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────────────── BRAND COLLAB ─────────────── -->
+    <section class="brand-collab section" id="brand-collab">
+        <div class="container">
+            <div class="brand-collab__inner reveal">
+                <div class="brand-collab__icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                        <circle cx="9" cy="7" r="4" />
+                        <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                    </svg>
+                </div>
+                <div class="brand-collab__body">
+                    <p class="section-tag">Partnerships</p>
+                    <h2 class="brand-collab__title">Brand Partnership Model</h2>
+                    <p class="brand-collab__text">Creation Hub facilitates brand collaborations for eligible Pro
+                        members. Our team handles outreach, brief management, and delivery coordination — connecting
+                        verified creators with premium Indian and global brands.</p>
+                    <p class="brand-collab__text">For partnerships negotiated and hosted through the studio, a
+                        commission of <strong>10–15%</strong> applies on the final deal value. No upfront fees. We earn
+                        when you earn.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────────────── FINAL CTA ─────────────── -->
+    <section class="final-cta section" id="final-cta">
+        <div class="final-cta__bg"></div>
+        <div class="container">
+            <div class="final-cta__inner reveal">
+                <h2 class="final-cta__headline">Ready to Create?</h2>
+                <p class="final-cta__sub">Book your session or join a membership to start building consistently.</p>
+                <div class="final-cta__actions">
+                    <a href="#studio-access" class="btn btn--primary btn--large" id="final-book-btn">Book Now</a>
+                    <a href="#memberships" class="btn btn--ghost btn--large" id="final-member-btn">Become a Member</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────────────── FOOTER ─────────────── -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="index.html" class="nav__logo">Creation<span>Hub</span></a>
+                    <p class="footer__tagline">Build. Create. Scale.</p>
+                    <p class="footer__location">Noida, Delhi NCR, India</p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__col">
+                        <h4>Studio</h4>
+                        <a href="index.html">Home</a>
+                        <a href="pricing.html">Pricing</a>
+                        <a href="pricing.html#post-production">Services</a>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Community</h4>
+                        <a href="community.html">Community</a>
+                        <a href="register.html">Join</a>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Contact</h4>
+                        <a href="mailto:hello@CreationHub.in">hello@CreationHub.in</a>
+                        <a href="tel:+919999999999">+91 99999 99999</a>
+                    </div>
+                </div>
+                <div class="footer__social">
+                    <h4>Follow Us</h4>
+                    <div class="footer__social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="X / Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4l16 16M4 20L20 4" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2025 Creation Hub. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="pricing.js"></script>
+</body>
+
+</html>

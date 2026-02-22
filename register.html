@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join Creation Hub — Book a Membership</title>
+    <meta name="description"
+        content="Join Creation Hub as a creator. Choose your membership, book studio access, and start building professional content in Noida's premier creator infrastructure." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="register.css" />
+</head>
+
+<body>
+
+    <!-- ─────────────────── NAV ─────────────────── -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__logo">Creation<span>Hub</span></a>
+            <ul class="nav__links">
+                <li><a href="index.html#problem">About</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="register.html" class="nav__cta-link">Join Now</a></li>
+            </ul>
+            <button class="nav__hamburger" id="hamburger" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav__mobile" id="mobileMenu">
+            <a href="index.html#problem">About</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="community.html">Community</a>
+            <a href="register.html">Join Now</a>
+        </div>
+    </nav>
+
+    <!-- ─────────────────── HERO ─────────────────── -->
+    <section class="reg-hero" id="hero">
+        <div class="reg-hero__glow reg-hero__glow--left"></div>
+        <div class="reg-hero__glow reg-hero__glow--right"></div>
+        <div class="reg-hero__content">
+            <div class="reg-hero__badge">Noida's Premier Creator Infrastructure</div>
+            <h1 class="reg-hero__headline">Join Creation Hub</h1>
+            <p class="reg-hero__sub">Professional space. Real gear. A community that creates.</p>
+            <a href="#apply-form" class="btn btn--primary btn--large" id="hero-apply-btn">Become a Member</a>
+            <p class="reg-hero__note">Limited memberships available each month</p>
+        </div>
+        <div class="reg-hero__scroll-hint">
+            <span>Scroll</span>
+            <div class="reg-hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ─────────────────── MEMBERSHIP PLANS ─────────────────── -->
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Membership Plans</p>
+                <h2 class="section-title">Choose Your Access Level</h2>
+                <p class="section-sub">Consistent studio access at better rates. Priority booking. Real benefits.</p>
+            </div>
+            <div class="pricing__grid pricing__grid--two">
+
+                <!-- Creator Membership -->
+                <div class="plan-card" id="plan-creator">
+                    <div class="plan-card__header">
+                        <p class="plan-card__tier">Creator</p>
+                        <div class="plan-card__price">
+                            <span class="plan-card__currency">₹</span>
+                            <span class="plan-card__amount">1,999</span>
+                            <span class="plan-card__period">/month</span>
+                        </div>
+                        <p class="plan-card__tagline">Everything you need to create consistently.</p>
+                    </div>
+                    <ul class="plan-card__features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Priority booking access</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>4 studio hours included per month</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Equipment library access</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Community &amp; events access</li>
+                    </ul>
+                    <a href="#apply-form" class="btn btn--outline" id="apply-creator-btn"
+                        data-plan="Creator — ₹1,999/mo">Join Creator</a>
+                </div>
+
+                <!-- Pro Creator (Featured) -->
+                <div class="plan-card plan-card--featured" id="plan-pro">
+                    <div class="plan-card__badge">Recommended</div>
+                    <div class="plan-card__header">
+                        <p class="plan-card__tier">Pro Creator</p>
+                        <div class="plan-card__price">
+                            <span class="plan-card__currency">₹</span>
+                            <span class="plan-card__amount">4,999</span>
+                            <span class="plan-card__period">/month</span>
+                        </div>
+                        <p class="plan-card__tagline">For creators scaling output and brand deals.</p>
+                    </div>
+                    <ul class="plan-card__features">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Extended studio access — 10 hrs/month</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Editing credits included</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Brand collaboration eligibility</li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>Priority support &amp; dedicated contact</li>
+                    </ul>
+                    <a href="#apply-form" class="btn btn--primary" id="apply-pro-btn"
+                        data-plan="Pro Creator — ₹4,999/mo">Join Pro</a>
+                </div>
+
+            </div>
+            <p class="pricing__note">Not ready for a membership? <a href="pricing.html">View hourly rates →</a></p>
+        </div>
+    </section>
+
+    <!-- ─────────────────── WHY JOIN ─────────────────── -->
+    <section class="why-us section" id="why-us">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Studio Benefits</p>
+                <h2 class="section-title">Why Join Creation Hub</h2>
+                <p class="section-sub">Built for creators who are serious about production quality and consistent
+                    output.</p>
+            </div>
+            <div class="why-us__grid">
+
+                <div class="why-card" id="why-card-1">
+                    <div class="why-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon points="23 7 16 12 23 17 23 7" />
+                            <rect x="1" y="5" width="15" height="14" rx="2" />
+                        </svg>
+                    </div>
+                    <h3>Professional Infrastructure</h3>
+                    <p>Access broadcast-grade cameras, lighting rigs, soundproofed spaces, and podcast suites — without
+                        owning any of it.</p>
+                </div>
+
+                <div class="why-card" id="why-card-2">
+                    <div class="why-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="4" width="18" height="18" rx="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                    </div>
+                    <h3>Priority Booking</h3>
+                    <p>Members get first access to studio slots before general bookings open. Never miss your shooting
+                        window again.</p>
+                </div>
+
+                <div class="why-card" id="why-card-3">
+                    <div class="why-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                        </svg>
+                    </div>
+                    <h3>Editing &amp; Production Support</h3>
+                    <p>Pro members get editing credits each month. Our post-production team handles cuts, thumbnails,
+                        and colour grading.</p>
+                </div>
+
+                <div class="why-card" id="why-card-4">
+                    <div class="why-card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Brand Collaboration Access</h3>
+                    <p>Pro members are added to our active creator roster which we pitch to brand partners. When a
+                        brand match is confirmed, we manage briefs, contracts, and coordination. A commission of
+                        10–15% applies only on deals we successfully close — no upfront fee, no forced deals.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────────────────── JOIN FORM ─────────────────── -->
+    <section class="apply section" id="apply-form">
+        <div class="container">
+            <div class="apply__inner">
+                <div class="apply__left">
+                    <p class="section-tag">Join Now</p>
+                    <h2 class="section-title apply__title">Ready to Create?<br />Let's Get You In.</h2>
+                    <p class="apply__desc">Fill in the form below and our team will reach out within 24 hours to confirm
+                        your membership and schedule your first studio session.</p>
+                    <div class="apply__trust">
+                        <div class="apply__trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            <span>No Hidden Fees</span>
+                        </div>
+                        <div class="apply__trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                            <span>24-hr Response</span>
+                        </div>
+                        <div class="apply__trust-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>Cancel Anytime</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="apply__form-wrap">
+                    <form class="apply__form" id="applicationForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name <span class="required">*</span></label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Aryan Mehta" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="aryan@email.com" required />
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="instagram">Instagram Handle <span class="required">*</span></label>
+                                <input type="text" id="instagram" name="instagram" placeholder="@yourhandle" required />
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="youtube">YouTube Channel <span class="optional">Optional</span></label>
+                                <input type="text" id="youtube" name="youtube"
+                                    placeholder="youtube.com/c/yourchannel" />
+                            </div>
+                            <div class="form-group">
+                                <label for="content-type">Content Type <span class="required">*</span></label>
+                                <select id="content-type" name="content-type" required>
+                                    <option value="" disabled selected>Select category</option>
+                                    <option value="video">YouTube / Long-form Video</option>
+                                    <option value="reels">Reels / Short-form</option>
+                                    <option value="podcast">Podcast / Audio</option>
+                                    <option value="photography">Photography</option>
+                                    <option value="mixed">Mixed / Multiple formats</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="shoots-per-month">Sessions Needed Per Month <span
+                                        class="required">*</span></label>
+                                <select id="shoots-per-month" name="shoots-per-month" required>
+                                    <option value="" disabled selected>Select frequency</option>
+                                    <option value="1-2">1 – 2 sessions</option>
+                                    <option value="3-4">3 – 4 sessions</option>
+                                    <option value="5-8">5 – 8 sessions</option>
+                                    <option value="8+">8+ sessions</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="plan">Preferred Membership <span class="required">*</span></label>
+                                <select id="plan" name="plan" required>
+                                    <option value="" disabled selected>Select a plan</option>
+                                    <option value="Creator — ₹1,999/mo">Creator — ₹1,999/mo</option>
+                                    <option value="Pro Creator — ₹4,999/mo">Pro Creator — ₹4,999/mo</option>
+                                    <option value="Hourly — No membership">Just hourly rates for now</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group form-group--full">
+                            <label for="motivation">What do you want to create at the studio? <span
+                                    class="required">*</span></label>
+                            <textarea id="motivation" name="motivation" rows="4"
+                                placeholder="Tell us about your content, what you're currently creating, and what you're hoping to produce at Creation Hub..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--large form-submit" id="submitApplication">
+                            <span class="btn-text">Submit &amp; Join the Studio</span>
+                            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="apply__success" id="applySuccess">
+                        <div class="apply__success-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                        </div>
+                        <h3>You're In!</h3>
+                        <p>Our team will reach out within 24 hours to confirm your membership and get your first session
+                            booked.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────────────────── FAQ ─────────────────── -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">FAQ</p>
+                <h2 class="section-title">Your Questions, Answered</h2>
+                <p class="section-sub">Everything you need to know before joining.</p>
+            </div>
+            <div class="faq__list">
+
+                <div class="faq__item" id="faq-1">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>What's included in the studio hours?</span>
+                        <div class="faq__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></div>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Your included hours cover full access to the studio environment, equipment setup (camera,
+                            lighting, audio), and the space itself. Additional hours beyond your plan are billed at the
+                            standard hourly rate — Creator ₹499/hr, Pro ₹899/hr, or Podcast Suite ₹1,099/hr.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" id="faq-2">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>Can I cancel my membership anytime?</span>
+                        <div class="faq__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></div>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Yes — memberships are month-to-month with no lock-in. You can cancel before your next billing
+                            date and your access continues until the end of your paid period. No exit fees, no awkward
+                            conversations.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" id="faq-3">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>What are the editing credits on the Pro plan?</span>
+                        <div class="faq__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></div>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Pro members receive editing credits usable against our post-production services — short-form
+                            edits, long-form YouTube production, or thumbnails. Credits are allocated monthly and don't
+                            roll over. Check the <a href="pricing.html">pricing page</a> for individual service rates.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq__item" id="faq-4">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>How does brand collaboration eligibility work?</span>
+                        <div class="faq__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></div>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Pro members are added to our active creator roster which we pitch to brand partners. When a
+                            brand match is confirmed, we manage briefs, contracts, and coordination. A commission of
+                            10–15% applies only on deals we successfully close — no upfront fee, no forced deals.</p>
+                    </div>
+                </div>
+
+                <div class="faq__item" id="faq-5">
+                    <button class="faq__question" aria-expanded="false">
+                        <span>I'm a beginner — can I still join?</span>
+                        <div class="faq__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg></div>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Absolutely. The Creator membership is designed for exactly that — giving you access to
+                            professional infrastructure you couldn't afford on your own. All you need is a desire to
+                            create consistently. Follower counts don't matter here. Output does.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─────────────────── FOOTER ─────────────────── -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="index.html" class="nav__logo">Creation<span>Hub</span></a>
+                    <p class="footer__tagline">Build. Create. Scale.</p>
+                    <p class="footer__location">Noida, Delhi NCR, India</p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__col">
+                        <h4>Studio</h4>
+                        <a href="index.html">Home</a>
+                        <a href="pricing.html">Pricing</a>
+                        <a href="pricing.html#post-production">Services</a>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Community</h4>
+                        <a href="community.html">Community</a>
+                        <a href="register.html">Join</a>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Contact</h4>
+                        <a href="mailto:hello@CreationHub.in">hello@CreationHub.in</a>
+                        <a href="tel:+919999999999">+91 99999 99999</a>
+                    </div>
+                </div>
+                <div class="footer__social">
+                    <h4>Follow Us</h4>
+                    <div class="footer__social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="X / Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4l16 16M4 20L20 4" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2025 Creation Hub. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="register.js"></script>
+</body>
+
+</html>
